@@ -1,76 +1,99 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101820">
-<title>DARIX - خدمات التوصيل</title>
+<meta name="theme-color" content="#17243B">
+<link rel="manifest" href="./manifest.webmanifest">
+<title>DARIX | داريكس</title>
 <style>
 *{box-sizing:border-box}
 body{
  margin:0;
  font-family:Arial,sans-serif;
- background:#101820;
+ background:#f4f5f7;
+ color:#17243B;
+}
+header{
+ background:#17243B;
  color:white;
- text-align:center;
+ padding:28px 22px 55px;
+ border-radius:0 0 30px 30px;
 }
-header{padding:35px 15px}
-.logo{font-size:38px;font-weight:bold;color:#35d0a0}
-h1{font-size:25px}
-p{color:#c5cbd0}
-main{padding:20px}
+.logo{font-size:36px;font-weight:900;color:#F47B20}
+.logo span{color:white}
+.tag{color:#d6dce5;margin-top:8px}
+main{max-width:520px;margin:-25px auto 0;padding:0 18px}
+.welcome{margin-bottom:25px}
+.welcome h1{font-size:25px}
+.welcome p{color:#697586;line-height:1.8}
 .card{
- background:#1c2934;
- padding:25px;
- margin:18px auto;
- border-radius:18px;
- max-width:420px;
+ background:white;
+ border-radius:20px;
+ padding:23px;
+ margin-bottom:17px;
+ box-shadow:0 5px 22px #17243B10;
 }
+.symbol{
+ width:48px;height:48px;
+ background:#fff0e4;
+ color:#F47B20;
+ border-radius:14px;
+ display:grid;place-items:center;
+ font-size:25px;
+}
+h2{font-size:19px;margin:15px 0 8px}
+.card p{color:#697586;font-size:14px;line-height:1.8}
 a{
  display:block;
- background:#35d0a0;
- color:#101820;
+ background:#F47B20;
+ color:white;
  text-decoration:none;
- padding:16px;
+ text-align:center;
+ padding:15px;
  border-radius:12px;
- margin-top:18px;
  font-weight:bold;
+ margin-top:18px;
 }
-footer{padding:30px;color:#89949c}
+a.secondary{background:#17243B}
+footer{text-align:center;padding:30px;color:#8993a2;font-size:13px}
 </style>
 </head>
 <body>
 <header>
-<div class="logo">DARIX</div>
-<p>خدمات التوصيل والشحن</p>
+ <div class="logo">DARIX <span>داريكس</span></div>
+ <div class="tag">خدمات التوصيل والشحن في العراق</div>
 </header>
+
 <main>
-<h1>أهلاً بك في DARIX</h1>
-<p>نوصل شحنتك بكل سهولة وأمان</p>
+ <section class="welcome">
+  <h1>أهلاً بك في DARIX 👋</h1>
+  <p>نوصل شحنتك بكل سهولة وأمان. ابدأ طلبك وتابع شحنتك من مكان واحد.</p>
+ </section>
 
-<div class="card">
-<h2>إضافة شحنة جديدة</h2>
-<p>سجل طلب التوصيل وأرسل تفاصيل شحنتك</p>
-<a href="https://forms.gle/gewkDA4zWpudk8P87">
-إضافة شحنة
-</a>
-</div>
+ <section class="card">
+  <div class="symbol">📦</div>
+  <h2>إضافة شحنة جديدة</h2>
+  <p>سجّل بيانات المرسل والمستلم حتى نبدأ بإجراءات التوصيل.</p>
+  <a href="https://forms.gle/gewkDA4zWpudk8P87">إضافة شحنة جديدة</a>
+ </section>
 
-<div class="card">
-<h2>تتبع شحنتك</h2>
-<p>تابع حالة شحنتك باستخدام رقم التتبع</p>
-<a href="https://script.google.com/macros/s/AKfycbxtUkWtjuBi6u_u98i993gjV4mDWVZBp46C5TlDTVJvweyURb4IVoMXmW9PIO4hj_TDug/exec">
-تتبع الشحنة
-</a>
-</div>
+ <section class="card">
+  <div class="symbol">🔎</div>
+  <h2>تتبع شحنتك</h2>
+  <p>أدخل رقم التتبع لمعرفة حالة شحنتك وآخر تحديث.</p>
+  <a class="secondary" href="https://script.google.com/macros/s/AKfycbxtUkWtjuBi6u_u98i993gjV4mDWVZBp46C5TlDTVJvweyURb4IVoMXmW9PIO4hj_TDug/exec">تتبع الشحنة</a>
+ </section>
 </main>
-<footer>DARIX © 2026</footer>
-<link rel="manifest" href="./manifest.webmanifest">
+
+<footer>DARIX © جميع الحقوق محفوظة 2026</footer>
+
 <script>
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js");
-  });
+ window.addEventListener("load", () => {
+  navigator.serviceWorker.register("./service-worker.js");
+ });
 }
 </script>
 </body>
