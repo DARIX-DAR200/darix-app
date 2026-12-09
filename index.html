@@ -65,5 +65,13 @@ footer{padding:30px;color:#89949c}
 </div>
 </main>
 <footer>DARIX © 2026</footer>
+<link rel="manifest" href="./manifest.webmanifest">
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
 </body>
 </html>
