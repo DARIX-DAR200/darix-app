@@ -1,0 +1,11 @@
+{
+  "name": "DARIX - خدمات التوصيل",
+  "short_name": "DARIX",
+  "description": "خدمات التوصيل والشحن في العراق",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "lang": "ar",
+  "dir": "rtl"
+}
